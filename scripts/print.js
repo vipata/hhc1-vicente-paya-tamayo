@@ -1,3 +1,3 @@
-document.querySelectorAll('.print-button').forEach((button) => {
-  button.addEventListener('click', () => window.print());
-});
+export function printRecipe() {
+  window.print();
+}
