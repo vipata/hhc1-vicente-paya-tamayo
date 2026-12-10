@@ -11,14 +11,17 @@
       href="/img/restaurante-mobile-800.webp"
       imagesrcset="/img/restaurante-mobile-480.webp 480w, /img/restaurante-mobile-800.webp 800w"
       imagesizes="100vw"
+      media="(max-width: 47.99rem)"
+      fetchpriority="high"
     />
     <link
       rel="preload"
       as="image"
-      href="/img/restaurante-desktop-800.webp"
-      imagesrcset="/img/restaurante-desktop-800.webp 800w, /img/restaurante-desktop-1200.webp 1200w"
-      imagesizes="33vw"
+      href="/img/restaurante-desktop-467.webp"
+      imagesrcset="/img/restaurante-desktop-467.webp 467w, /img/restaurante-desktop-1200.webp 1200w"
+      imagesizes="(min-width: 75rem) 467px, 40vw"
       media="(min-width: 48rem)"
+      fetchpriority="high"
     />
   </head>
   <body>
@@ -29,8 +32,8 @@
         <picture>
           <source
             media="(min-width: 48rem)"
-            srcset="/img/restaurante-desktop-800.webp 800w, /img/restaurante-desktop-1200.webp 1200w"
-            sizes="33vw"
+            srcset="/img/restaurante-desktop-467.webp 467w, /img/restaurante-desktop-1200.webp 1200w"
+            sizes="(min-width: 75rem) 467px, 40vw"
           />
           <source srcset="/img/restaurante-mobile-480.webp 480w, /img/restaurante-mobile-800.webp 800w" sizes="100vw" />
           <img
