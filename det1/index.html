@@ -9,6 +9,14 @@
       content="Receta de paella de marisco paso a paso: ingredientes, elaboración del sofrito y cocción del arroz, con imágenes del proceso y vídeo."
     />
     <link rel="stylesheet" href="/scss/main.scss" />
+    <link
+      rel="preload"
+      as="image"
+      href="/img/paella.jpg?as=webp&width=800&quality=60"
+      imagesrcset="/img/paella.jpg?as=webp&width=400&quality=60 400w, /img/paella.jpg?as=webp&width=800&quality=60 800w, /img/paella.jpg?as=webp&width=1200&quality=60 1200w, /img/paella.jpg?as=webp&width=1600&quality=60 1600w"
+      imagesizes="(min-width: 75rem) 73rem, calc(100vw - 2rem)"
+      fetchpriority="high"
+    />
     <script type="module" src="/scripts/main.js"></script>
   </head>
   <body>
@@ -33,6 +41,7 @@
           width="800"
           height="450"
           loading="eager"
+          fetchpriority="high"
         />
 
         <p>
