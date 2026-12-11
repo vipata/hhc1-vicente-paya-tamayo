@@ -105,18 +105,31 @@
 
         <h2>Vídeo de la receta</h2>
         <div class="video-responsive">
-          <iframe
-            width="560"
-            height="315"
-            src="https://www.youtube.com/embed/a_3_0rHeFjk?si=mQH_uO3iuFCNR7uh"
-            title="Proceso de elaboración de la paella de marisco"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            loading="lazy"
-            allowfullscreen
-          ></iframe>
+          <button
+            type="button"
+            class="video-facade"
+            data-video-id="a_3_0rHeFjk"
+            data-video-title="Proceso de elaboración de la paella de marisco"
+            aria-label="Reproducir vídeo: Proceso de elaboración de la paella de marisco"
+          >
+            <img
+              src="https://i.ytimg.com/vi/a_3_0rHeFjk/hqdefault.jpg"
+              alt=""
+              width="480"
+              height="360"
+              loading="lazy"
+            />
+            <svg class="video-facade__play" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+              <circle cx="32" cy="32" r="30" fill="#fff" fill-opacity="0.85" />
+              <path d="M26 20l18 12-18 12z" fill="#111" />
+            </svg>
+          </button>
         </div>
+        <noscript>
+          <p>
+            <a href="https://www.youtube.com/watch?v=a_3_0rHeFjk">Ver el vídeo en YouTube</a>
+          </p>
+        </noscript>
 
         <p>
           <button type="button" class="btn print-button">Imprimir receta</button>

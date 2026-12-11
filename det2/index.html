@@ -96,18 +96,31 @@
 
         <h2>Vídeo de la receta</h2>
         <div class="video-responsive">
-          <iframe
-            width="560"
-            height="315"
-            src="https://www.youtube.com/embed/i7yyMbQkEhc?si=ibqCuFIwkLais9Q9"
-            title="Proceso de elaboración de la tortilla de patatas con cebolla"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            loading="lazy"
-            allowfullscreen
-          ></iframe>
+          <button
+            type="button"
+            class="video-facade"
+            data-video-id="i7yyMbQkEhc"
+            data-video-title="Proceso de elaboración de la tortilla de patatas con cebolla"
+            aria-label="Reproducir vídeo: Proceso de elaboración de la tortilla de patatas con cebolla"
+          >
+            <img
+              src="https://i.ytimg.com/vi/i7yyMbQkEhc/hqdefault.jpg"
+              alt=""
+              width="480"
+              height="360"
+              loading="lazy"
+            />
+            <svg class="video-facade__play" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+              <circle cx="32" cy="32" r="30" fill="#fff" fill-opacity="0.85" />
+              <path d="M26 20l18 12-18 12z" fill="#111" />
+            </svg>
+          </button>
         </div>
+        <noscript>
+          <p>
+            <a href="https://www.youtube.com/watch?v=i7yyMbQkEhc">Ver el vídeo en YouTube</a>
+          </p>
+        </noscript>
 
         <p>
           <button type="button" class="btn print-button">Imprimir receta</button>
