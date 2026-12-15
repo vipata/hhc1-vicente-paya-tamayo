@@ -9,6 +9,14 @@
       content="Listado de platos de cocina tradicional: paella, tortilla de patatas, salmorejo y crema catalana, con imagen y breve descripción de cada receta."
     />
     <link rel="stylesheet" href="/scss/main.scss" />
+    <link
+      rel="preload"
+      as="image"
+      href="/img/paella.jpg?as=webp&width=400&height=300&quality=60"
+      imagesrcset="/img/paella.jpg?as=webp&width=300&height=225&quality=60 300w, /img/paella.jpg?as=webp&width=400&height=300&quality=60 400w, /img/paella.jpg?as=webp&width=600&height=450&quality=60 600w, /img/paella.jpg?as=webp&width=800&height=600&quality=60 800w"
+      imagesizes="(max-width: 35.4rem) calc(100vw - 2rem), (max-width: 51.4rem) calc((100vw - 3.5rem) / 2), (max-width: 67.4rem) calc((100vw - 5rem) / 3), 274px"
+      fetchpriority="high"
+    />
   </head>
   <body>
     <include src="partials/header.html"></include>
@@ -35,7 +43,8 @@
             alt="Paella de marisco servida en su paellera, con arroz, cigalas, mejillones y almejas"
             width="400"
             height="300"
-            loading="lazy"
+            loading="eager"
+            fetchpriority="high"
           />
           <h2 class="card__title">Paella valenciana</h2>
           <p class="card__desc">
